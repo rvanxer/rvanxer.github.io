@@ -1,6 +1,6 @@
 # Dependencies
-markdown:         redcarpet
-highlighter:      pygments
+markdown:         kramdown
+highlighter:      rouge
 
 # Permalinks
 permalink:        pretty
@@ -9,7 +9,7 @@ permalink:        pretty
 # Setup
 title:            Rajat Verma
 tagline:          'Personal website'
-description:      'Researcher, <br>Data and Design Enthusiast'
+description:      'Researcher | Data Scientist | Design Enthusiast'
 # url:              http://hyde.getpoole.com
 baseurl:          /
 
@@ -17,10 +17,12 @@ author:
   name:           'Rajat Verma'
   # url:            https://twitter.com/mdo
 
-paginate:         5
 
 # Custom vars
 # version:          2.1.0
 
 github:
   repo:           https://github.com/rvanxer/rvanxer.github.io
+
+# Search-engine description (the sidebar uses description above).
+seo_description: "Transport researcher and data scientist at TU Delft working on human mobility, geospatial data, multimodal networks and accessibility."

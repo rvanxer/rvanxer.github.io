@@ -1,47 +1,23 @@
-<div class="sidebar">
-  <div class="container sidebar-sticky">
+<aside class="sidebar" aria-label="Profile and navigation">
+  <div class="container sidebar-inner">
     <div class="sidebar-about">
-      <h1>
-        <a href="{{ site.baseurl }}">
-          {{ site.title }}
-        </a>
-      </h1>
+      <h1><a href="{{ site.baseurl }}">{{ site.title }}</a></h1>
       <p class="lead">{{ site.description }}</p>
     </div>
-
-    <nav class="sidebar-nav">
-      {% for node in site.pages %}
-        <!-- <a class="sidebar-nav-item" href="{{node.url}}">|{{node.title}}| + |{{node.url}}|</a> -->
-      {% endfor %}
+    <nav class="sidebar-nav" aria-label="Main navigation">
       <a class="sidebar-nav-item" href="/index.html#about">About</a>
+      <a class="sidebar-nav-item" href="/index.html#news">News</a>
       <a class="sidebar-nav-item" href="/index.html#publications">Publications</a>
       <a class="sidebar-nav-item" href="/index.html#projects">Projects</a>
-      <a class="sidebar-nav-item" href="/index.html#courses">Courses</a>
-      <a class="sidebar-nav-item" href="/index.html#contact">Contact</a>
-      <!-- <hr> -->
       <a class="sidebar-nav-item" href="/public/CV/out/CV.pdf">CV</a>
-
-      <!-- <a class="sidebar-nav-item{% if page.url == site.baseurl %} active{% endif %}" href="{{ site.baseurl }}">About</a> -->
-
-      <!-- {% comment %}
-        The code below dynamically generates a sidebar nav of pages with
-        `layout: page` in the front-matter. See readme for usage.
-      {% endcomment %}
-
-      {% assign pages_list = site.pages %}
-      {% for node in pages_list %}
-        {% if node.title != null %}
-          {% if node.layout == "page" %}
-            <a class="sidebar-nav-item{% if page.url == node.url %} active{% endif %}" href="{{ node.url }}">{{ node.title }}</a>
-          {% endif %}
-        {% endif %}
-      {% endfor %} -->
-
-      <!-- <a class="sidebar-nav-item" href="{{ site.github.repo }}/archive/v{{ site.version }}.zip">Download</a> -->
-      <!-- <a class="sidebar-nav-item" href="{{ site.github.repo }}">GitHub project</a> -->
-      <!-- <span class="sidebar-nav-item">Currently v{{ site.version }}</span> -->
     </nav>
-
-    <!-- <p>&copy; {{ site.time | date: '%Y' }}. All rights reserved.</p> -->
+    <nav class="sidebar-social" aria-label="Social and research profiles">
+      <a href="https://www.linkedin.com/in/rajat-verma-nl/" rel="me">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=eUl1nl8AAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-2273-8706" rel="me">ORCID</a>
+      <a href="https://github.com/rvanxer" rel="me">GitHub</a>
+      <a href="https://medium.com/@emphasent" rel="me">Medium</a>
+      <a href="https://www.behance.net/emphasent" rel="me">Behance</a>
+    </nav>
   </div>
-</div>
+</aside>
