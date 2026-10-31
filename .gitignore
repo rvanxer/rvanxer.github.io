@@ -46,3 +46,11 @@ vendor
 .jekyll-cache/
 .jekyll-metadata
 .sass-cache/
+
+# Session history and generated CV build files
+.Rhistory
+/public/CV/**/*.aux
+/public/CV/**/*.out
+/public/CV/**/*.fls
+/public/CV/**/*.fdb_latexmk
+/public/CV/**/*.synctex.gz

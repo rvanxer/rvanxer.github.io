@@ -103,3 +103,9 @@ Local development files and installed dependencies are excluded from the generat
 - [Jekyll Markdown pages](https://jekyllrb.com/docs/pages/)
 - [Jekyll local development commands](https://jekyllrb.com/docs/usage/)
 - [GitHub: testing a Jekyll site locally](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll)
+
+## Repository housekeeping
+
+Keep the CV source (`public/CV/CV.tex` and `CV.cls`) and published PDF (`public/CV/out/CV.pdf`). LaTeX auxiliary files, session histories and generated website output are ignored. Installed preview dependencies in `vendor/bundle/` remain local and are excluded from publication.
+
+The layout is adapted from [Hyde](https://github.com/poole/hyde) and [Poole](https://github.com/poole/poole) by Mark Otto. Their original source attribution remains in the CSS files.

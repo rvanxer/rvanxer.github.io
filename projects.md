@@ -91,7 +91,7 @@ Python · PySpark · Smartphone GPS · Origin–destination analysis · Travel-d
 <article class="card project-card" id="project-hsees" markdown="1">
 
 <a class="project-image-link" href="https://umnilab.github.io/HSEES_doc/">
-<img class="project-image" src="/public/img/project-hsees.png" alt="A-RESCUE 3.0 evacuation simulation interface showing the Jacksonville road network, simulated vehicles, shelters and traffic statistics" width="1280" loading="lazy">
+<img class="project-image" src="/public/img/project-HSEES.png" alt="A-RESCUE 3.0 evacuation simulation interface showing the Jacksonville road network, simulated vehicles, shelters and traffic statistics" width="1280" loading="lazy">
 </a>
 
 <div class="project-content" markdown="1">
