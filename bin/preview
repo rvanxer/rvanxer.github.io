@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+site_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$site_root"
+
+export BUNDLE_GEMFILE="$site_root/Gemfile.preview"
+export BUNDLE_PATH="$site_root/vendor/bundle"
+
+if ! bundle check >/dev/null 2>&1; then
+  bundle install
+fi
+
+printf '\nLocal preview: http://127.0.0.1:4000/\nSave a page to rebuild and refresh the browser. Press Ctrl+C to stop.\n\n'
+exec bundle exec jekyll serve --host 127.0.0.1 --livereload "$@"

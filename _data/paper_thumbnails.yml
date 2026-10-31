@@ -1,0 +1,314 @@
+# Figure provenance and deterministic crop settings.
+- label: spatial-access-america
+  image: /public/img/paper-spatial-access-america.png
+  paper_url: https://doi.org/10.1038/s41597-025-05440-8
+  source_url: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41597-025-05440-8/MediaObjects/41597_2025_5440_Fig1_HTML.png
+  figure: Figure 1
+  source_kind: publisher figure
+  alt: Map of US study areas in Spatial Access of America
+  crop_box:
+  - 110
+  - 70
+  - 510
+  - 332
+  source_size:
+  - 1900
+  - 633
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: distance-decay
+  image: /public/img/paper-distance-decay.png
+  paper_url: https://doi.org/10.1016/j.jtrangeo.2024.104061
+  source_url: https://ars.els-cdn.com/content/image/1-s2.0-S0966692324002709-gr2_lrg.jpg
+  figure: Figure 2A
+  source_kind: publisher figure
+  alt: Distance-decay curves by travel mode, urbanity and trip characteristics
+  crop_box:
+  - 0
+  - 0
+  - 1630
+  - 988
+  source_size:
+  - 3177
+  - 988
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: compound-disasters
+  image: /public/img/paper-compound-disasters.png
+  paper_url: https://doi.org/10.1016/j.ijdrr.2024.104914
+  source_url: https://ars.els-cdn.com/content/image/1-s2.0-S2212420924006769-gr1_lrg.jpg
+  figure: Figure 1, risk-perception and trade-off detail
+  source_kind: publisher figure
+  alt: Hurricane Ida and COVID-19 risk perception and trade-offs
+  crop_box:
+  - 815
+  - 15
+  - 1615
+  - 815
+  source_size:
+  - 2763
+  - 1438
+  white_padding_to_preserve_figure: false
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: ida-evacuation-return
+  image: /public/img/paper-ida-evacuation-return.png
+  paper_url: https://doi.org/10.1016/j.ijdrr.2024.104977
+  source_url: https://ars.els-cdn.com/content/image/1-s2.0-S2212420924007398-gr6_lrg.jpg
+  figure: Figure 6, panel A1
+  source_kind: publisher figure
+  alt: Evacuation patterns in merged census tracts; panel A1 maps evacuation rate
+    in wave 1, with Hurricane Ida trajectory overlaid.
+  crop_box:
+  - 50
+  - 0
+  - 800
+  - 695
+  source_size:
+  - 3067
+  - 2695
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: home-detection
+  image: /public/img/paper-home-detection.png
+  paper_url: https://doi.org/10.1140/epjds/s13688-023-00447-w
+  source_url: https://media.springernature.com/full/springer-static/image/art%3A10.1140%2Fepjds%2Fs13688-023-00447-w/MediaObjects/13688_2023_447_Fig4_HTML.jpg
+  figure: Figure 4
+  source_kind: publisher figure
+  alt: Radar chart comparing home-detection algorithm performance across study datasets
+  crop_box:
+  - 0
+  - 0
+  - 480
+  - 480
+  source_size:
+  - 1445
+  - 673
+  white_padding_to_preserve_figure: false
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: crosswalk-detection
+  image: /public/img/paper-crosswalk-detection.png
+  paper_url: https://doi.org/10.1177/03611981231210545
+  source_url: https://journals.sagepub.com/doi/10.1177/03611981231210545
+  figure: Figure 5
+  source_kind: figure from locally held published PDF
+  alt: 'Illustration of pedestrian network completion: Los Angeles neighbourhood map
+    with predicted and true crosswalk points, and a schematic of the completion method.'
+  crop_box:
+  - 5
+  - 0
+  - 1087
+  - 1082
+  source_size:
+  - 1092
+  - 1082
+  white_padding_to_preserve_figure: false
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: pedestrian-criticality
+  image: /public/img/paper-pedestrian-criticality.png
+  paper_url: https://doi.org/10.1038/s42949-023-00114-z
+  source_url: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42949-023-00114-z/MediaObjects/42949_2023_114_Fig1_HTML.png
+  figure: Figure 1
+  source_kind: publisher figure
+  alt: Pedestrian network routes linking an origin and two destinations in Austin
+  crop_box:
+  - 0
+  - 0
+  - 850
+  - 597
+  source_size:
+  - 1350
+  - 597
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: evacuation-decisions
+  image: /public/img/paper-evacuation-decisions.png
+  paper_url: https://doi.org/10.1016/j.trd.2022.103323
+  source_url: https://ars.els-cdn.com/content/image/1-s2.0-S1361920922001511-gr3_lrg.jpg
+  figure: Figure 3A, forecast-map detail
+  source_kind: publisher figure
+  alt: Screenshot of the survey forecast map used to study information processing
+    and evacuation-decision certainty.
+  crop_box:
+  - 350
+  - 380
+  - 1100
+  - 931
+  source_size:
+  - 3071
+  - 931
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: covid-contact-density
+  image: /public/img/paper-covid-contact-density.png
+  paper_url: https://www.nature.com/articles/s41598-021-90483-1
+  source_url: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-90483-1/MediaObjects/41598_2021_90483_Fig1_HTML.png
+  figure: Figure 1
+  source_kind: publisher figure
+  alt: New York City map of contact density and neighbourhood income in April 2020
+  crop_box:
+  - 990
+  - 0
+  - 1618
+  - 628
+  source_size:
+  - 2005
+  - 628
+  white_padding_to_preserve_figure: false
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: vehicular-emissions
+  image: /public/img/paper-vehicular-emissions.png
+  paper_url: https://journals.sagepub.com/doi/abs/10.1177/0361198120914304
+  source_url: https://journals.sagepub.com/doi/10.1177/0361198120914304
+  figure: Figure 6, left 3D panel
+  source_kind: figure from locally held published PDF
+  alt: Network emission diagram of CO2 for the Chicago city network, showing emissions,
+    flow and density under the base validation scenario.
+  crop_box:
+  - 0
+  - 0
+  - 886
+  - 664
+  source_size:
+  - 886
+  - 664
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: snowplow-behaviour
+  image: /public/img/paper-snowplow-behaviour.png
+  paper_url: https://journals.sagepub.com/doi/abs/10.1177/0361198119850131
+  source_url: https://journals.sagepub.com/doi/10.1177/0361198119850131
+  figure: Figure 2
+  source_kind: figure from locally held published PDF
+  alt: Screenshot of a typical CAMS video, showing following vehicles and the collision-avoidance
+    relative-distance overlay on a snowy road.
+  crop_box:
+  - 320
+  - 0
+  - 918
+  - 598
+  source_size:
+  - 1060
+  - 598
+  white_padding_to_preserve_figure: false
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: emission-framework
+  image: /public/img/paper-emission-framework.png
+  paper_url: https://doi.org/10.1016/j.jth.2018.05.041
+  source_url: https://www.sciencedirect.com/science/article/pii/S2214140518302263
+  figure: Network emission diagram from the corresponding 2018 research poster
+  source_kind: corresponding 2018 research poster; linked abstract has no figures
+  alt: CO2 network emission diagram from the corresponding 2018 research poster
+  crop_box:
+  - 2760
+  - 850
+  - 3145
+  - 1100
+  source_size:
+  - 4000
+  - 3200
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: evacuation-congestion
+  image: /public/img/paper-evacuation-congestion.png
+  paper_url: https://ieeexplore.ieee.org/document/9564797
+  source_url: https://repository.tudelft.nl/record/uuid%3A1861f367-3149-4085-bcbc-87352e9fb956
+  figure: Figure 5D
+  source_kind: figure from locally held published PDF
+  alt: Road congestion criticality during Hurricane Matthew evacuation in Jacksonville
+  crop_box:
+  - 1040
+  - 850
+  - 1545
+  - 1265
+  source_size:
+  - 3091
+  - 4000
+  white_padding_to_preserve_figure: true
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160
+- label: snowplow-thesis
+  image: /public/img/paper-snowplow-thesis.png
+  paper_url: http://search.proquest.com/openview/e31a00b1a882fe0f035a4c7fb260f00f/1?pq-origsite=gscholar&cbl=18750&diss=y
+  source_url: https://www.proquest.com/docview/2311960073
+  figure: Figure 2-1, rear-mounted CAMS equipment detail
+  source_kind: locally held July 2019 thesis manuscript
+  alt: Rear-mounted camera and warning-light equipment evaluated in the master's thesis
+  crop_box:
+  - 800
+  - 1880
+  - 1400
+  - 2480
+  source_size:
+  - 3091
+  - 4000
+  white_padding_to_preserve_figure: false
+  file_size_px:
+  - 320
+  - 320
+  display_size_px:
+  - 160
+  - 160

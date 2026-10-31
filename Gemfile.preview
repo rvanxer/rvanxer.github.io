@@ -1,0 +1,11 @@
+source "https://rubygems.org"
+
+# Core Jekyll is sufficient: this site uses its own layouts and no custom plugins.
+gem "jekyll", "~> 3.9.5"
+gem "kramdown-parser-gfm", "~> 1.1"
+gem "webrick", "~> 1.9"
+
+# Keep local preview compatible with the Ruby 2.6 shipped on this Mac.
+gem "ffi", "< 1.16" if Gem::Version.new(RUBY_VERSION) < Gem::Version.new("2.7")
+gem "concurrent-ruby", "< 1.3.5" if Gem::Version.new(RUBY_VERSION) < Gem::Version.new("2.7")
+gem "rexml", "< 3.3" if Gem::Version.new(RUBY_VERSION) < Gem::Version.new("2.7")

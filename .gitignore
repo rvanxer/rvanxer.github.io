@@ -40,3 +40,9 @@ validation-report.json
 # Folders to ignore
 node_modules
 vendor
+
+# Local Jekyll preview state
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/

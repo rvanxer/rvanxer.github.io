@@ -26,3 +26,13 @@ github:
 
 # Search-engine description (the sidebar uses description above).
 seo_description: "Transport researcher and data scientist at TU Delft working on human mobility, geospatial data, multimodal networks and accessibility."
+
+# Local development files are not part of the published website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Gemfile.preview
+  - Gemfile.preview.lock
+  - README.md
+  - bin
+  - vendor
