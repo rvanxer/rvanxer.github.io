@@ -150,8 +150,14 @@ a:focus-visible {
   gap: 1rem;
 }
 
+.article-thumbnail {
+  display: block;
+  width: 160px;
+  height: 160px;
+}
+
 .article-thumbnail img {
-  width: 100%;
+  width: 160px;
   height: 160px;
   object-fit: contain;
   margin: 0;
@@ -166,6 +172,11 @@ a:focus-visible {
 .project-card {
   padding: 0;
   overflow: hidden;
+}
+
+/* Markdown wraps a linked project image in a paragraph. */
+.project-card > p {
+  margin: 0;
 }
 
 .project-image-link {
@@ -265,12 +276,12 @@ a:focus-visible {
   }
 
   .article-thumbnail {
-    width: 180px;
+    width: 160px;
     max-width: 100%;
   }
 
   .article-thumbnail img {
-    height: 130px;
+    height: 160px;
   }
 
   .project-content {
@@ -282,4 +293,9 @@ a:focus-visible {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* Identify the current page without changing the sidebar layout. */
+.sidebar-nav-item[aria-current="page"] {
+  font-weight: 700;
 }
