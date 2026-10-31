@@ -11,7 +11,8 @@ title:            Rajat Verma
 tagline:          'Personal website'
 description:      'Researcher | Data Scientist | Design Enthusiast'
 # url:              http://hyde.getpoole.com
-baseurl:          /
+# This personal GitHub Pages site is hosted at the domain root.
+baseurl:          ""
 
 author:
   name:           'Rajat Verma'
