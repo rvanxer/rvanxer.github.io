@@ -312,3 +312,15 @@
   display_size_px:
   - 160
   - 160
+- label: phd-thesis
+  image: /public/img/paper-phd-thesis.png
+  paper_url: https://doi.org/10.25394/PGS.26321260
+  source_url: https://ndownloader.figshare.com/files/47750083
+  figure: Figure 6-4A, Indianapolis (page 125)
+  source_kind: published PhD dissertation PDF, rendered at 1600 px page height
+  alt: Map of compound social vulnerability and diesel particulate matter disadvantage in Indianapolis from the PhD thesis
+  crop_box: [158, 155, 575, 598]
+  source_size: [1237, 1600]
+  white_padding_to_preserve_figure: true
+  file_size_px: [320, 320]
+  display_size_px: [160, 160]

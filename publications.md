@@ -2,10 +2,54 @@
 layout: page
 title: Publications
 permalink: /publications/
-description: "Journal articles, conference publications and research posters by Rajat Verma."
+description: "Theses, journal articles, conference publications and research posters by Rajat Verma."
 ---
 
 <!-- Add a publication by copying an article block below. The text inside each block is Markdown. -->
+
+## Theses
+
+<article class="card card-wide article article-with-thumbnail" markdown="1" id="paper-phd-thesis">
+
+<a class="article-thumbnail" href="https://doi.org/10.25394/PGS.26321260" aria-label="Read Advancing the quantitative assessment of transportation equity for planning">
+<img src="/public/img/paper-phd-thesis.png" alt="Map of compound social vulnerability and diesel particulate matter disadvantage in Indianapolis from the PhD thesis" width="160" height="160" loading="lazy" title="Figure 6-4A, Indianapolis">
+</a>
+
+<div class="article-content" markdown="1">
+
+[Advancing the quantitative assessment of transportation equity for planning](https://doi.org/10.25394/PGS.26321260)
+{: .article-title }
+
+**Verma, R.**, Purdue University
+{: .article-authors }
+
+*PhD thesis* (**2024**)
+{: .article-journal }
+
+</div>
+
+</article>
+
+<article class="card card-wide article article-with-thumbnail" markdown="1" id="paper-snowplow-thesis">
+
+<a class="article-thumbnail" href="http://search.proquest.com/openview/e31a00b1a882fe0f035a4c7fb260f00f/1?pq-origsite=gscholar&amp;cbl=18750&amp;diss=y" aria-label="Read Evaluation of a Rear-End Collision Avoidance System on Winter Maintenance Trucks">
+<img src="/public/img/paper-snowplow-thesis.png" alt="Rear-mounted camera and warning-light equipment evaluated in the master&#x27;s thesis" width="160" height="160" loading="lazy" title="Figure 2-1, rear-mounted CAMS equipment detail">
+</a>
+
+<div class="article-content" markdown="1">
+
+[Evaluation of a Rear-End Collision Avoidance System on Winter Maintenance Trucks](http://search.proquest.com/openview/e31a00b1a882fe0f035a4c7fb260f00f/1?pq-origsite=gscholar&cbl=18750&diss=y)
+{: .article-title }
+
+**Verma, R.**, Michigan State University
+{: .article-authors }
+
+*M.S. thesis* (**2019**)
+{: .article-journal }
+
+</div>
+
+</article>
 
 ## Peer-reviewed Journals
 
@@ -350,25 +394,5 @@ An Efficient Calibration Methodology of Microsimulation Model for Signalized Int
 
 *98th Annual Meeting of Transportation Research Board (TRB)* (**Jan 2019**, Washington D.C.)
 {: .article-journal }
-
-</article>
-
-## M.S. Thesis
-
-<article class="card card-wide article article-with-thumbnail" markdown="1" id="paper-snowplow-thesis">
-
-<a class="article-thumbnail" href="http://search.proquest.com/openview/e31a00b1a882fe0f035a4c7fb260f00f/1?pq-origsite=gscholar&amp;cbl=18750&amp;diss=y" aria-label="Read Evaluation of a Rear-End Collision Avoidance System on Winter Maintenance Trucks">
-<img src="/public/img/paper-snowplow-thesis.png" alt="Rear-mounted camera and warning-light equipment evaluated in the master&#x27;s thesis" width="160" height="160" loading="lazy" title="Figure 2-1, rear-mounted CAMS equipment detail">
-</a>
-
-<div class="article-content" markdown="1">
-
-[Evaluation of a Rear-End Collision Avoidance System on Winter Maintenance Trucks](http://search.proquest.com/openview/e31a00b1a882fe0f035a4c7fb260f00f/1?pq-origsite=gscholar&cbl=18750&diss=y)
-{: .article-title }
-
-**Verma, R.**, Michigan State University
-{: .article-authors }
-
-</div>
 
 </article>

@@ -181,21 +181,22 @@ a:focus-visible {
 
 .project-image-link {
   display: block;
-  background: #f1f5f6;
+  background: #d9d9d9;
 }
 
 .project-image {
   width: 100%;
   height: auto;
-  max-height: 25rem;
+  max-height: 30rem;
   object-fit: contain;
   margin: 0;
+  padding: 0.25rem;
   border-radius: 0;
 }
 
-.project-image-map {
-  padding: 0.75rem;
-}
+/* .project-image-map {
+  padding: 0.25rem;
+} */
 
 .project-content {
   padding: 1.25rem;
