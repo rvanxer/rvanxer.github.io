@@ -4,7 +4,7 @@ font-family: Helvetica, Arial, "PT Sans", sans-serif;
 }
 
 h1, h2, h3 {
-  font-family: Helvetica, Arial, "PT Sans", sans-serif;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
 }
 
 li:not(:last-child) {
